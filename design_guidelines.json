@@ -1,0 +1,85 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 4: Swiss & High-Contrast (Clean Light Productivity)",
+  "colors": {
+    "background_primary": "#FAFAFA",
+    "background_secondary": "#FFFFFF",
+    "text_primary": "#0A0A0A",
+    "text_secondary": "#525252",
+    "border": "#E5E5E5",
+    "primary_accent": "#0A0A0A",
+    "secondary_accent": "#EA580C",
+    "status": {
+      "todo": "#525252",
+      "in_progress": "#EA580C",
+      "done": "#16A34A",
+      "overdue": "#DC2626"
+    }
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "Satoshi",
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl tracking-tight font-black",
+      "h2": "text-2xl sm:text-3xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "body": "text-sm sm:text-base leading-relaxed text-gray-700",
+      "label": "text-xs tracking-[0.2em] uppercase font-bold text-gray-500"
+    }
+  },
+  "layout": {
+    "global": "Left sidebar (collapsible) + top utility bar + main content area.",
+    "spacing": "Generous spacing. p-8 or p-12 for containers.",
+    "cards": "Flat, pure white background, 1px border (#E5E5E5), no shadow. On hover: slight -translate-y-1 and shadow-sm.",
+    "dashboard_grid": "Bento grid for top stats (grid-cols-4), single prioritized list or kanban board below."
+  },
+  "components": {
+    "buttons": "Flat, sharp or slight rounded (rounded-md). Primary: bg-black text-white hover:bg-gray-800. Secondary: bg-transparent border border-gray-300 text-black hover:bg-gray-50.",
+    "inputs": "Shadcn standard, 1px border, flat white bg, focus:ring-1 focus:ring-black.",
+    "dialog": "Shadcn Dialog for Create/Edit Task. Crisp borders, close icon top right.",
+    "toast": "Sonner for notifications. Position: bottom-right. Minimal styling, white background.",
+    "dropdown": "Shadcn DropdownMenu for filters and status changes. No unnecessary padding.",
+    "calendar": "Shadcn Calendar for Due Date. Monochromatic selection state."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Stroke width 1.5 or 2, color matching text hierarchy. Keep icons visually balanced with text."
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure minimum 4.5:1 contrast for text.",
+    "testing": "CRITICAL: All interactive elements MUST have data-testid attributes (e.g., data-testid='create-task-btn', data-testid='login-submit').",
+    "focus": "Clear focus rings (focus:ring-black) on all interactive elements."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1637625854255-d893202554f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHdoaXRlJTIwZ2VvbWV0cmljJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODEyOTk0NDZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "hero_background",
+        "description": "Abstract white geometric texture for landing page hero background or auth page split screen."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHx6ZW4lMjBtaW5pbWFsaXN0JTIwY2FsbSUyMHdvcmtzcGFjZXxlbnwwfHx8fDE3ODEyOTk0NDZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "empty_state",
+        "description": "Zen minimalist calm workspace image to be used when the task list is empty (Zero Inbox)."
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the Light theme. Do NOT use purple or violet gradients.",
+    "Follow the 'Swiss & High-Contrast' archetype: mostly monochrome (black, white, gray) with deliberate rust/orange accents for active states.",
+    "Use Shadcn UI components for complex interactions (Dialog, Dropdown, Calendar, Sonner). Customize them to remove default Vercel/Stripe gloss—make them flat with 1px borders.",
+    "Ensure the app layout utilizes a collapsible sidebar and top nav for a true SaaS feel, similar to Linear or Height.",
+    "Include data-testid on every interactive element to pass tests.",
+    "Implement JS-only (no .tsx) since the tech stack is React.js.",
+    "Avoid centering everything. Left-align text, labels, and lists to improve scanability.",
+    "Install 'lucide-react' for icons if not already present.",
+    "Set up Tailwind to use 'Cabinet Grotesk' for font-sans (headings) and 'Satoshi' for body."
+  ]
+}
